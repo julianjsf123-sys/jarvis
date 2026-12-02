@@ -1,0 +1,65 @@
+:root {
+  --arc: #00d4ff;
+  --bg: #010c14;
+  --panel: rgba(0, 30, 50, 0.85);
+  --red: #ff2244;
+  --green: #00ff88;
+  --mono: ui-monospace, 'Share Tech Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--arc);
+  font-family: var(--mono);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 12px;
+}
+
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 1.4rem; letter-spacing: 0.2em; }
+
+.status { font-size: 0.8rem; }
+.status.online { color: var(--green); }
+.status.offline { color: var(--red); }
+
+#chat {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--panel);
+  border: 1px solid var(--arc);
+  border-radius: 6px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.msg { max-width: 85%; padding: 6px 10px; border-radius: 4px; white-space: pre-wrap; }
+.msg.user { align-self: flex-end; background: rgba(0, 212, 255, 0.15); }
+.msg.jarvis { align-self: flex-start; border-left: 2px solid var(--arc); }
+
+form { display: flex; gap: 8px; }
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  background: var(--panel);
+  color: var(--arc);
+  border: 1px solid var(--arc);
+  border-radius: 4px;
+  font: inherit;
+}
+button {
+  padding: 10px 16px;
+  background: transparent;
+  color: var(--arc);
+  border: 1px solid var(--arc);
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
