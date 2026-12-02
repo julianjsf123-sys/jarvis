@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#010c14">
+  <title>J.A.R.V.S</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>J.A.R.V.S</h1>
+    <span id="status" class="status offline">OFFLINE</span>
+  </header>
+
+  <main id="chat" aria-live="polite"></main>
+
+  <form id="commandForm">
+    <input id="commandInput" type="text" placeholder="Befehl eingeben …" autocomplete="off" required>
+    <button type="submit">Senden</button>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>

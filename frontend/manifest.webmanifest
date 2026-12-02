@@ -1,0 +1,10 @@
+{
+  "name": "J.A.R.V.S",
+  "short_name": "JARVS",
+  "lang": "de",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#010c14",
+  "theme_color": "#010c14",
+  "icons": []
+}
